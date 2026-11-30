@@ -72,6 +72,9 @@ hf_cache/
 wandb/
 mlruns/
 chroma_db/
+checkpoint-*/
+distilbert-*/
+runs/
 *.sqlite
 *.sqlite3
 *.db
